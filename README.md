@@ -1,5 +1,8 @@
 # Missas de Natal e Ano Novo – Grupo Perussi
 
+
+![Tela do plugin](screenshots/missas-natal-grupo-perussi.png)
+
 Plugin WordPress para as **paróquias cadastrarem os horários das missas** de Natal e Ano Novo e os fiéis encontrarem com busca e filtros.
 
 - Shortcodes `[missas_natal_formulario]` (cadastro) e `[missas_natal]` (exibição)
